@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Elementi di soluzione/">
+    <File Path="docs/CSharp14.md" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/Elementi di soluzione/docs/">
+    <File Path="docs/CSharp14.md" />
+  </Folder>
+  <Project Path="c-sharp-examples/c-sharp-examples.csproj" />
+</Solution>
